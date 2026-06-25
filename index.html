@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbería Los Diamantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENÚ -->
+    <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#precios">Precios</a>
+        <a href="#barberos">Barberos</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#citas">Agendar Cita</a>
+    </nav>
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+        <div class="hero-contenido">
+            <img src="logo.png.jpeg" alt="Logo Barbería Los Diamantes" class="logo-principal">
+            <a href="#citas" class="btn-principal">RESERVAR CITA</a>
+        </div>
+    </section>
+
+    <!-- PRECIOS -->
+    <section id="precios" class="seccion">
+        <h2>Precios</h2>
+        <div class="contenedor-cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=800&q=80" alt="Corte clásico">
+                <h3>Corte Clásico</h3>
+                <p>S/ 15.00</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=80" alt="Fade">
+                <h3>Fade</h3>
+                <p>S/ 20.00</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=800&q=80" alt="Corte y barba">
+                <h3>Corte + Barba</h3>
+                <p>S/ 25.00</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BARBEROS -->
+    <section id="barberos" class="seccion">
+        <h2>Barberos</h2>
+        <div class="contenedor-cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=80" alt="Álvaro">
+                <h3>Álvaro</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503951458645-643d53bfd90f?auto=format&fit=crop&w=800&q=80" alt="Fernando">
+                <h3>Fernando</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section id="catalogo" class="seccion">
+        <h2>Catálogo de Cortes</h2>
+        <div class="contenedor-cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=800&q=80" alt="Low Fade">
+                <h3>Low Fade</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=80" alt="French Crop">
+                <h3>French Crop</h3>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=800&q=80" alt="Buzz Cut">
+                <h3>Buzz Cut</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- CITAS -->
+    <section id="citas" class="seccion">
+        <h2>Agendar Cita</h2>
+        <form id="formulario">
+            <input type="text" id="nombre" placeholder="Nombre del cliente" required>
+            
+            <select id="barbero" required>
+                <option value="">Seleccione un barbero</option>
+                <option value="Álvaro">Álvaro</option>
+                <option value="Fernando">Fernando</option>
+            </select>
+
+            <input type="date" id="fecha" required>
+
+            <select id="hora" required>
+                <option value="">Seleccione una hora</option>
+                <option>09:00 a. m.</option>
+                <option>10:00 a. m.</option>
+                <option>11:00 a. m.</option>
+                <option>12:00 p. m.</option>
+                <option>01:00 p. m.</option>
+                <option>02:00 p. m.</option>
+                <option>03:00 p. m.</option>
+                <option>04:00 p. m.</option>
+                <option>05:00 p. m.</option>
+                <option>06:00 p. m.</option>
+                <option>07:00 p. m.</option>
+                <option>08:00 p. m.</option>
+                <option>09:00 p. m.</option>
+                <option>10:00 p. m.</option>
+            </select>
+
+            <button type="submit">Confirmar Cita</button>
+        </form>
+
+        <div id="listaCitas"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

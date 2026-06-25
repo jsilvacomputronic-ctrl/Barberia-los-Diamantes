@@ -1,0 +1,277 @@
+/* ===========================
+   ESTILOS GENERALES
+=========================== */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url("https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* ===========================
+   MENÚ
+=========================== */
+.menu{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.92);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 3px 15px rgba(0,0,0,.5);
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 18px;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.menu a:hover{
+    background: gold;
+    color: black;
+}
+
+/* ===========================
+   PORTADA
+=========================== */
+.hero{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+}
+
+.hero-contenido{
+    position: relative;
+    display: inline-block;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+.logo-principal{
+    width: 900px;
+    max-width: 95vw;
+    border-radius: 25px;
+    border: 3px solid gold;
+    display: block;
+    box-shadow: 0 0 25px rgba(255,215,0,.35), 0 0 60px rgba(255,215,0,.20);
+}
+
+/* ===========================
+   BOTÓN PRINCIPAL
+=========================== */
+.btn-principal{
+    position: absolute;
+    top: 42%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-decoration: none;
+    background: gold;
+    color: black;
+    font-weight: bold;
+    font-size: 24px;
+    padding: 18px 45px;
+    border-radius: 50px;
+    animation: brillo 1.5s infinite;
+}
+
+.btn-principal:hover{
+    transform: translate(-50%, -50%) scale(1.05);
+}
+
+@keyframes brillo{
+    0%{ box-shadow: 0 0 10px gold; }
+    50%{ box-shadow: 0 0 30px gold; }
+    100%{ box-shadow: 0 0 10px gold; }
+}
+
+/* ===========================
+   SECCIONES
+=========================== */
+.seccion{
+    padding: 100px 10%;
+}
+
+h2{
+    text-align: center;
+    color: gold;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+/* ===========================
+   TARJETAS
+=========================== */
+.contenedor-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card{
+    background: rgba(20,20,20,.95);
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: .3s;
+    box-shadow: 0 0 15px rgba(255,215,0,.15);
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(255,215,0,.25);
+}
+
+.card img{
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.card h3{
+    color: gold;
+    padding: 20px 15px 10px;
+}
+
+.card p{
+    padding: 0 15px 20px;
+}
+
+/* ===========================
+   FORMULARIO
+=========================== */
+form{
+    max-width: 700px;
+    margin: auto;
+    background: rgba(20,20,20,.95);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+input, select{
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #2a2a2a;
+    color: white;
+    font-size: 16px;
+}
+
+input:focus, select:focus{
+    outline: 2px solid gold;
+}
+
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: gold;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover{
+    transform: scale(1.02);
+}
+
+/* ===========================
+   LISTA DE CITAS Y BOTÓN ELIMINAR
+=========================== */
+#listaCitas{
+    max-width: 700px;
+    margin: 30px auto 0;
+}
+
+.cita{
+    background: rgba(20,20,20,.95);
+    border-left: 5px solid gold;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.cita h3{
+    color: gold;
+    margin-bottom: 10px;
+}
+
+.cita p{
+    margin: 5px 0;
+}
+
+.btn-eliminar {
+    background: #ff4d4d !important;
+    color: white !important;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+    width: auto !important;
+    transition: 0.3s;
+}
+
+.btn-eliminar:hover {
+    background: #ff1a1a !important;
+    transform: scale(1.03);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media(max-width:768px){
+    .menu{
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo-principal{
+        width: 350px;
+    }
+
+    .btn-principal{
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+
+    .seccion{
+        padding: 90px 5%;
+    }
+
+    .card img{
+        height: 220px;
+    }
+}
